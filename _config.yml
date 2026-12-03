@@ -21,15 +21,14 @@ repository               : "seongbohwang/seongbohwang.github.io"
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  name             : "Seongbo Hwang"
+  pronouns         :
+  bio              : "AI & Production and Logistics Optimization"
+  location         : "South Korea"
+  employer         : "Pusan National University"
+  uri              :
+  email            : "ssbb7977@naver.com" 
 
   # Academic websites
   academia         : # URL
@@ -50,7 +49,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "seongbohwang"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
